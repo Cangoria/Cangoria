@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">Cangoria</title>
+  <desc id="desc">An open C and a delicate orbital path beside the Cangoria wordmark, in cool blue and gray.</desc>
+  <rect width="1000" height="250" rx="16" fill="#141e28"/>
+  <g transform="translate(110 0)">
+  <path d="M179 80a56 56 0 1 0 0 90" fill="none" stroke="#a7c4dc" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="145" cy="125" rx="77" ry="24" transform="rotate(-31 145 125)" fill="none" stroke="#607f97" stroke-width="1.4"/>
+  <circle cx="209" cy="89" r="5" fill="#a7c4dc"/>
+  </g>
+  <text x="610" y="156" text-anchor="middle" fill="#e1ebf4" font-family="Georgia, 'Times New Roman', serif" font-size="96" letter-spacing="1">Cangoria</text>
+  <path d="M76 212H924" stroke="#334556" stroke-width="1"/>
+  <circle cx="924" cy="212" r="2.5" fill="#607f97"/>
+</svg>
